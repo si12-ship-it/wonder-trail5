@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wonder Trail 2D</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<header><div class="brand"><span>✦</span> WONDER TRAIL <small>2D ADVENTURE</small></div><div class="right"><input id="devPw" class="devpw" type="password" placeholder="DEV" autocomplete="off" aria-label="개발자 모드 비밀번호"><div class="stage-pill">CHAPTER <b id="chapNo">1</b>/4</div><div class="stage-pill">STAGE <b id="stageNo">01</b>/40</div><button id="soundBtn" class="round" type="button" title="음악 켜기" aria-label="배경 음악 켜기">♫ OFF</button></div></header>
+<main>
+<canvas id="game" width="960" height="540"></canvas>
+<div class="hud"><div class="stat"><b class="coin">✦</b><div><small>COINS</small><strong id="coins">0</strong></div></div><div class="stage-name" id="stageName">SUNNY MEADOW</div><div class="stat"><b>⚑</b><div><small>CHECKPOINT</small><strong id="checkpointCount">0/3</strong></div></div><button id="shopBtn" class="shop-open">상점</button><button id="pauseBtn" class="pause">Ⅱ</button></div>
+<div class="touch-help">← → 이동　 SPACE 점프　 분홍 스프링 자동 점프　 X 공격(스테이지당 5발)　 C 보호막(상점 구매)　 P 일시정지</div>
+<div id="start" class="veil"><div class="panel"><div class="eyebrow">A LITTLE ADVENTURE</div><h1>Wonder <em>Trail</em></h1><p>4개의 챕터, 40개의 스테이지! 체크포인트를 발견하고 위험한 장애물을 돌파해봐!</p><div class="demo"><div class="cube"><i></i><i></i><b></b></div><span>✦</span></div><div id="saveInfo" class="save-info"></div><button id="continueBtn" class="primary hidden">이어하기</button><div id="stageRow" class="stage-row hidden"><select id="stageSel" aria-label="스테이지 선택"></select><button id="goStage" type="button">이 스테이지 시작</button></div><button id="startBtn" class="primary">모험 시작하기 <b>→</b></button><small>← → 이동 · SPACE 점프 · X 에너지탄(스테이지당 5발)</small></div></div>
+<div id="pause" class="veil hidden"><div class="panel small"><div class="eyebrow">PAUSE</div><h2>잠깐 쉬어가기</h2><button id="resumeBtn" class="primary">계속하기 →</button><button id="saveBtn" class="primary alt" type="button">💾 지금 저장하기</button><small id="saveMsg">체크포인트·상점·스테이지 클리어 시 자동 저장돼요</small></div></div>
+<div id="shop" class="veil hidden"><div class="panel shop-panel"><div class="eyebrow">WONDER SHOP</div><h2>✦ 모험가 상점 ✦</h2><p>모은 코인으로 새로운 모습을 꾸미고 특별한 능력을 얻어봐!</p><div class="wallet">보유 코인 <b id="shopCoins">0</b> ✦</div><div class="shop-item"><div class="item-icon mint-icon">●</div><div><b>민트 캐릭터</b><small>산뜻한 민트색 캐릭터 스킨</small></div><button data-buy="mint">구매 · 35 코인</button></div><div class="shop-item"><div class="item-icon star-icon">✦</div><div><b>반짝 별 장신구</b><small>머리 위에 반짝이는 별 장식</small></div><button data-buy="star">구매 · 20 코인</button></div><div class="shop-item"><div class="item-icon shield-icon">◈</div><div><b>별빛 보호막 스킬</b><small>C 키로 2.2초간 장애물 무시 · 재사용 대기 8초</small></div><button data-buy="shield">구매 · 60 코인</button></div><div class="shop-actions"><button id="equipMint" class="secondary">민트 캐릭터 장착</button><button id="equipStar" class="secondary">별 장신구 장착</button></div><button id="shopClose" class="primary">상점 닫기</button></div></div>
+<div id="clear" class="veil hidden"><div class="panel small"><div class="eyebrow">STAGE CLEAR!</div><h2 id="clearTitle">멋지게 해냈어!</h2><p id="clearDesc">다음 세계가 기다리고 있어.</p><button id="nextBtn" class="primary">다음 스테이지 →</button></div></div>
+
+</main>
+<div id="devPanel" class="dev hidden"><b>DEV MODE</b><select id="devStage"></select><button id="devGo">이동</button><button id="devPrev">◀</button><button id="devNext">▶</button><button id="devGoal">골 앞으로</button><button id="devCp">다음 체크포인트</button><button id="devBoss">보스 구간</button><button id="devCoin">코인 +100</button><span class="sep"></span><button id="devEnd0">엔딩 보기</button><span class="sep"></span><label><input type="checkbox" id="devGod">무적</label><label><input type="checkbox" id="devBox">판정박스</label><label><input type="checkbox" id="devSlow">슬로우</label><button id="devOff">끄기</button><div id="devInfo"></div></div>
+<footer><span>EXPLORE • FIGHT • DISCOVER</span><span>WONDER TRAIL 2D</span></footer>
+</div><script src="game.js"></script>
+</body></html>
