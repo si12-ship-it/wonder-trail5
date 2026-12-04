@@ -1,4 +1,3 @@
-Wonder Trail 2D - boss zone cleanup
+Wonder Trail 2D - frame rate fix
 
-Replace the existing index.html, style.css, and game.js with these files.
-The final challenge now uses 7 wider, evenly spaced platforms, no floating moving platforms or flying enemies, and only existing chapter-specific hazards attached to platform surfaces / anchored warning zones. Hazard density is reduced.
+Replace index.html, style.css and game.js ALL together. Footer should show "v1.1 (fps fix)"; if not, the old files are still cached (press Ctrl+F5).
